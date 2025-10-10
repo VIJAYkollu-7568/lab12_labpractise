@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/VIJAYkollu-7568/practise_react",
+  "homepage": "https://github.com/VIJAYkollu-7568/git_actions_practise",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
