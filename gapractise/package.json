@@ -1,9 +1,9 @@
 {
-  "name": "react",
+  "name": "gapractise",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/VIJAYkollu-7568/git_actions_practise",
+  "homepage": "https://github.com/VIJAYkollu-7568/GA_PRACTISE",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
